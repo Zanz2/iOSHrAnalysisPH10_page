@@ -1,4 +1,4 @@
-[English](../disclaimer) | **Deutsch** | [中文](../zh/disclaimer) | [한국어](../ko/disclaimer) | [日本語](../ja/disclaimer)
+[English](../disclaimer) | **Deutsch** | [中文](../zh/disclaimer) | [한국어](../ko/disclaimer) | [日本語](../ja/disclaimer) | [Español](../es/disclaimer) | [Français](../fr/disclaimer)
 
 # Haftungsausschluss für ECG & HRV Insights Polar H10
 

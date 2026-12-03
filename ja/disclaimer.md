@@ -1,4 +1,4 @@
-[English](../disclaimer) | [Deutsch](../de/disclaimer) | [中文](../zh/disclaimer) | [한국어](../ko/disclaimer) | **日本語**
+[English](../disclaimer) | [Deutsch](../de/disclaimer) | [中文](../zh/disclaimer) | [한국어](../ko/disclaimer) | **日本語** | [Español](../es/disclaimer) | [Français](../fr/disclaimer)
 
 # ECG & HRV Insights Polar H10 免責事項
 
